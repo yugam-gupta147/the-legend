@@ -1,0 +1,2 @@
+# the-legend
+LEGEND'S FIRST REPOSITORY
